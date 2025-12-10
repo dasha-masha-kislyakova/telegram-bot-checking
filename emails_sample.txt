@@ -1,0 +1,4 @@
+# Пример списка email
+test@gmail.com
+nonexistent-domain-xyz-12345@example-nxdomain-test-xyz.invalid
+support@yandex.ru
